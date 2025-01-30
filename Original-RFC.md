@@ -1,4 +1,4 @@
-> **Note**
+> [!NOTE]
 > This document is included for archival purposes and does not represent the mod's current or planned features.
 
 contracts mod 
