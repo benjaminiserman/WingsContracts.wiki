@@ -5,9 +5,11 @@ Warning: Wing's Contracts requires [Architectury API](https://www.curseforge.com
 
 **Features**
 - Contracts can be used to easily exchange items between players (Bound Contracts) or with the server itself (Abyssal Contracts)
-- Rich default integrations with [Create](https://www.curseforge.com/minecraft/mc-mods/create), [Computercraft](https://www.curseforge.com/minecraft/mc-mods/computercraft), and [Create: Numismatics](https://www.curseforge.com/minecraft/mc-mods/numismatics), plus built-in contract compatibility for 20+ other mods.
-- Currency denomination support so Wing's Contracts can serve as the backbone of the server's economy.
+- Rich default integrations with [Create](https://www.curseforge.com/minecraft/mc-mods/create) (including support for factory gauges, display links, engineer's goggles, and ponders), [Computercraft](https://www.curseforge.com/minecraft/mc-mods/computercraft), and [Create: Numismatics](https://www.curseforge.com/minecraft/mc-mods/numismatics), plus built-in contract compatibility for 20+ other mods.
+- Currency denomination support so Wing's Contracts can serve as the backbone of your server's economy.
 - Optional scoreboard support so players can compete in their automation skills.
+- Rich datapack and config support so you can tweak the mod to fit your server or modpack's design.
+- Example datapacks and configurations are included: a singleplayer-oriented item-swapping contracts config (default), an economy server bulk order contracts config, and a technical-player-oriented config that gives special rewards for massive, challenging, limited-time bulk-order contracts.
 
 **What can I configure?**
 
@@ -22,5 +24,6 @@ You can change any of the following:
 - How much Abyssal Contracts are allowed to vary from their default values
 - How long the default contract cycle period is
 - How Abyssal Contract rarities are assigned
-- The general scale of the demand of Abyssal Contracts
+- The general scale of the bulk-item demand from Abyssal Contracts
 
+Contracts for animal products are not included by default in recognition of the horrific abuse we inflict on real-world factory-farmed animals. (see: male chick maceration, bobby calf slaughter, etc.)
