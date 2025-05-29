@@ -9,7 +9,8 @@ Warning: Wing's Contracts requires [Architectury API](https://www.curseforge.com
 - Currency denomination support so Wing's Contracts can serve as the backbone of your server's economy.
 - Optional scoreboard support so players can compete in their automation skills.
 - Rich datapack and config support so you can tweak the mod to fit your server or modpack's design.
-- Example datapacks and configurations are included: a config for singleplayer-oriented item-swapping contracts (default), a config designed for economy servers with bulk order contracts that award coin, and a technical-player-oriented config that gives special rewards for massive, challenging, limited-time bulk-order contracts.
+- A cosmetic spigot block so you can show what happens to contracted items after the contract is fulfilled. (lava blocks, anyone?)
+- Example datapacks and configurations including: a config for singleplayer-oriented item-swapping contracts (default), a config designed for economy servers with bulk order contracts that award coin, and a technical-player-oriented config that gives special rewards for massive, challenging, limited-time bulk-order contracts.
 
 **What can I configure?**
 
