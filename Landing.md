@@ -5,7 +5,7 @@ Warning: Wing's Contracts requires [Architectury API](https://www.curseforge.com
 
 **Features**
 - Contracts can be used to easily exchange items between players (Bound Contracts) or with the server itself (Abyssal Contracts)
-- Rich default integrations with [Create](https://www.curseforge.com/minecraft/mc-mods/create) (including support for factory gauges, display links, engineer's goggles, and ponders), [Computercraft](https://www.curseforge.com/minecraft/mc-mods/computercraft), [Create: Numismatics](https://www.curseforge.com/minecraft/mc-mods/numismatics), and [Vegan Delight](https://www.curseforge.com/minecraft/mc-mods/vegan-delight), plus built-in contract compatibility for 20+ other mods.
+- Rich default integrations with [Create](https://www.curseforge.com/minecraft/mc-mods/create) (Forge only: including support for factory gauges, display links, engineer's goggles, and ponders), [Computercraft](https://www.curseforge.com/minecraft/mc-mods/computercraft), [Create: Numismatics](https://www.curseforge.com/minecraft/mc-mods/numismatics), and [Vegan Delight](https://www.curseforge.com/minecraft/mc-mods/vegan-delight), plus built-in contract compatibility for 20+ other mods.
 - Currency denomination support so Wing's Contracts can serve as the backbone of your server's economy.
 - Optional scoreboard support so players can compete in their automation skills.
 - Rich datapack and config support so you can tweak the mod to fit your server or modpack's design.
@@ -27,6 +27,6 @@ You can change any of the following:
 - How Abyssal Contract rarities are assigned
 - The general scale of the bulk-item demand from Abyssal Contracts
 
-Note: Support for ponders, display links, and engineer's goggles are not yet available on Fabric, but will be added when Create v6 is released on that platform.
+Note: Create support is not yet available on Fabric, but will be added when Create Fabric is updated to v6.
 
 Contracts for animal products are not included by default in recognition of the horrific abuse we inflict on real-world factory-farmed animals. (see: male chick maceration, bobby calf slaughter, etc.)
