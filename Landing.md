@@ -5,7 +5,7 @@ Warning: Wing's Contracts requires [Architectury API](https://www.curseforge.com
 
 **Features**
 - Contracts can be used to easily exchange items between players (Bound Contracts) or with the server itself (Abyssal Contracts)
-- Rich default integrations with [Create](https://www.curseforge.com/minecraft/mc-mods/create) (Forge only: including support for factory gauges, display links, engineer's goggles, and ponders), [Computercraft](https://www.curseforge.com/minecraft/mc-mods/computercraft), [Create: Numismatics](https://www.curseforge.com/minecraft/mc-mods/numismatics), and [Vegan Delight](https://www.curseforge.com/minecraft/mc-mods/vegan-delight), plus built-in contract compatibility for 20+ other mods.
+- Rich default integrations with [Create](https://www.curseforge.com/minecraft/mc-mods/create) (Forge only until Create Fabric v6 is released: including support for factory gauges, display links, engineer's goggles, and ponders), [Computercraft](https://www.curseforge.com/minecraft/mc-mods/computercraft), [Create: Numismatics](https://www.curseforge.com/minecraft/mc-mods/numismatics), and [Vegan Delight](https://www.curseforge.com/minecraft/mc-mods/vegan-delight), plus built-in contract compatibility for 20+ other mods.
 - Currency denomination support so Wing's Contracts can serve as the backbone of your server's economy.
 - Optional scoreboard support so players can compete in their automation skills.
 - Rich datapack and config support so you can tweak the mod to fit your server or modpack's design.
