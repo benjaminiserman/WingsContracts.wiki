@@ -10,7 +10,7 @@ Warning: Wing's Contracts requires [Architectury API](https://www.curseforge.com
 - Optional scoreboard support so players can compete in their automation skills.
 - Rich datapack and config support so you can tweak the mod to fit your server or modpack's design.
 - A cosmetic spigot block so you can show what happens to contracted items after the contract is fulfilled. (lava blocks, anyone?)
-- Example datapacks and configurations including: a config for singleplayer-oriented item-swapping contracts (default), a config designed for economy servers with bulk order contracts that award coin, and a technical-player-oriented config that gives special rewards for massive, challenging, limited-time bulk-order contracts.
+- An example datapack is provided to assist you in learning how to configure the mod as you wish.
 
 **What can I configure?**
 
