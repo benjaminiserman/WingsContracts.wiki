@@ -1,7 +1,7 @@
 # About
 Warning: Wing's Contracts requires [Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-api) and [Kotlin for Forge](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge) or [Fabric Language Kotlin](https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin)
 
-**Wing's Contracts** is a mod that provides rewards for players to incentivize them to automate tasks in-game. Wing's Contracts is designed to work in Vanilla without any other content mods, but it's also designed to integrate well with tech and automation mods like [Create](https://www.curseforge.com/minecraft/mc-mods/create). Wing's Contracts is highly configurable so that server owners and modpack creators can tweak it to match their overall design.
+**Wing's Contracts** is a mod that provides rewards for players to incentivize them to automate bulk-item production. Wing's Contracts is designed to work in Vanilla without any other content mods, but it's also designed to integrate well with tech and automation mods like [Create](https://www.curseforge.com/minecraft/mc-mods/create). Wing's Contracts is highly configurable so that server owners and modpack creators can tweak it to match their overall design.
 
 **Features**
 - Contracts can be used to easily exchange items between players (Bound Contracts) or with the server itself (Abyssal Contracts)
