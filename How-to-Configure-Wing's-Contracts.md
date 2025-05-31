@@ -74,9 +74,16 @@ Contracts can optionally provide a semicolon-delimited list of `targetConditions
 | displayName        | the name of the item in the server's language (affected by anvil renames)                  |
 | burnTicks          | the number of ticks an item fuels a furnace (e.g.: 1600 for coal)                          |
 
+The `attribute` key allows you to read the [attribute modifiers](https://minecraft.wiki/w/Attribute) applied by the item. For example, the condition `attribute.minecraft:generic.armor_toughness.add>0.0` checks if a piece of equipment increases your toughness, like diamond or netherite armor. The final  component of an `attribute` key should always be one of the following:
+- `add` — Checks for modifiers that flatly increase or decrease an attribute.
+- `multBase` — Checks for modifiers that multiply the attribute's base value, before applying any `add` modifiers.
+- `multTotal` — Checks for modifiers that multiply the attributes total value, after applying all `add` modifiers.
+
+The `tag` key allows you to read arbitrary [NBT tags](https://minecraft.wiki/w/NBT_format) from the item. For example, you could use the condition `tag.Potion==night_vision` to check if an item has the Night Vision potion effect applied to it.
+
 ### Condition Operators
 
-It generally shouldn't matter accept when using a `tag` key, but all values are first converted into the Kotlin `string` type before being converted into the type read by the operator. This means you can use the regex-matching `$` even on values with a complex non-string type.
+It generally shouldn't matter except when using a `tag` key, but all values are first converted into the Kotlin `string` type before being converted into the type read by the operator. This means you can use the regex-matching `$` even on values with a complex non-string type.
 
 | Symbol | Name                     | Notes                                                                                         |
 |--------|--------------------------|-----------------------------------------------------------------------------------------------|
