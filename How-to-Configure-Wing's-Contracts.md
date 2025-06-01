@@ -20,7 +20,7 @@ Note: if you make any major changes to `defaultRewardMultiplier`, `defaultUnitsD
 Wing's Contracts uses datapacks to:
 1. Define the possible contracts that can appear in the Abyssal Contracts pool, or when a player right-clicks with a Blank Abyssal Contract. (`contracts`)
 2. Create the weighted bag for Abyssal Contract random rewards. (`rewards`)
-3. Block certain items from every appearing as an Abyssal Contract reward via the `replaceRewardWithRandomRate` config setting. (`blockedRewards`)
+3. Block certain items from every appearing as an Abyssal Contract reward via the `replaceRewardWithRandomRate` config setting. (`blockedReplacementRewards`)
 
 ## Setting Up Your Datapack
 
