@@ -1,4 +1,4 @@
-Here are some ways to re-configure the mod to fit some common scenarios. The default configuration is a relatively soft and versatile system designed primarily for singleplayer or casual low-economy SMP servers. If you're reading this that's probably not what you're looking for, but I set it to be default because I figure most players *are* casual survival players.
+Here are some ways to re-configure the mod to fit some common scenarios. The default configuration is a relatively soft and versatile system designed primarily for singleplayer or casual low-economy SMP servers. If you're reading this that's probably not what you're looking for, but I set it to be default because I figure most players *are* casual survival players. I'll only be going into the high level details here, but every config value has detailed comments to explain how to use it.
 
 # A Tech-Modpack Economy Server
 
@@ -45,9 +45,9 @@ First, let's make some changes to your world's `wingscontracts-server.toml`:
 - Set `contractPortalInputSlots` to `108` so that Contract Portals to match the much-larger `countPerUnit` that we'll set next.
 - Set `defaultUnitsDemandedMultiplier` to `0` so that all Abyssal Contracts will have the minimum possible units demanded of just 1.
 - Set `defaultCountPerUnitMultiplier` to `96` so that the one unit each Abyssal Contract does have will be 96x larger.
-- Set `defaultCycleDurationMs` to `259200000` so that the Abyssal Contracts will have a cycle length of three days.
-  - Consider setting this to a higher value if you'd like more time to set up your automation projects.
+- Set `defaultCycleDurationMs` to `604800000` so that the Abyssal Contracts will have a cycle length of one week.
+  - Consider setting this to a higher value if you'd like more time to set up your automation projects, or a lower value if you want a more intense challenge.
 - Set `defaultMaxLevel` to `1`—this is really just a cosmetic change thanks to what we do next.
-- Set `defaultExpiresIn` to `1` so that Abyssal Contracts only last one cycle—in this case three days.
+- Set `defaultExpiresIn` to `1` so that Abyssal Contracts only last one cycle—in this case one week.
 
 Second, create a new datapack for your world. Copy the file [fancy_rewards.json](https://github.com/benjaminiserman/WingsContracts/blob/main/example_datapack/data/wingscontracts/wingscontracts/fancy_rewards.json) from the example datapack into `your_datapack/data/wingscontracts/wingscontracts/` and rename it to `vanilla_rewards_default.json`. This datapack file replaces all of the default rewards with a bag of vanilla rewards that are rare or impossible to acquire in survival, such as totems of undying, hearts of the sea, and even level 6 enchanting books.
