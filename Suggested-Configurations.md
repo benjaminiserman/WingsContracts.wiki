@@ -11,7 +11,7 @@ First, make the following changes to your world's `wingscontracts-server.toml`:
 - Set `abyssalContractsPoolPicksCap` to `3` so that players can save some picks for next week if they'd like.
 - Set `allowBlankAbyssalContractUse` to `false` so that players can't mass-produce contracts for themselves.
 - Set `replaceRewardWithRandomRate` to `0` so that contracts only award our currency, never another contract's input.
-  - This helps a avoid players stepping on one another's toes by acquiring contracts that 
+  - This helps a avoid players stepping on one another's toes by acquiring contracts with rewards that make another player's factory obsolete.
 - Set `announceCycleLeaderboard` to `5` so players can see each others' weekly scores and compete amongst themselves.
 - Consider increasing `defaultUnitsDemandedMultiplier` or `defaultMaxLevel` so that contracts are more lucrative.
   - Remember to also adjust `rarityThresholds` to match.
@@ -32,7 +32,7 @@ Second, create a datapack (see the example datapack for help). Create a file `yo
   ]
 }
 ```
-You can replace `"wingscontracts:abyssal_coin"` with the item ID for your most basic currency item. `minecraft:lapis_lazuli`, `minecraft:emerald`, `numismatics:spur`, `createdeco:gold_coin`, etc. This change swaps the default rewards of gold ingots and lapis lazuli and emeralds with for just our chosen currency. 
+You can replace `"wingscontracts:abyssal_coin"` with the item ID for your most basic currency item. `minecraft:lapis_lazuli`, `minecraft:emerald`, `numismatics:spur`, `createdeco:gold_coin`, etc. This change swaps the default rewards of gold ingots and lapis lazuli and emeralds for just our chosen currency. 
 
 # A Hardcore Vanilla Technical Server
 Vanilla technical players tend to be less interested in economy systems due to how easy it is to obtain everything in Vanilla. These players want to automate things for the simple joy of obtuse engineering. Thus for this configuration we'll instead make contracts serve as limited-time tasks that require a massive single unit of input.
