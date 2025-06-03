@@ -51,10 +51,15 @@ Depending on the server you're playing on, some or all of the following methods 
 
 ![image](https://github.com/user-attachments/assets/a2880ccf-c2b3-49f6-b9b7-69fa4aa0981c)
 
-Bound Contracts allow you to link two portals with a custom contract between two players. Linked Contract Portals can exchange items across any distance and across dimensions, as long as the chunks on both sides are loaded. To balance this, 5% of items exchanged through a Bound Contract are lost by default. Bound Contracts allow endless two-way exchange, as long as both sides keep pumping in items. Thus, Bound Contracts do not use cycles and cannot level up.
+Bound Contracts allow you to link two portals with a custom contract between two players. Linked Contract Portals can exchange items across any distance and across dimensions, as long as the chunks on both sides are loaded. Bound Contracts allow endless two-way exchange, as long as both sides keep pumping in items. Thus, Bound Contracts do not use cycles and cannot level up.
 
 ![image](https://github.com/user-attachments/assets/e0df979c-438f-452e-8c18-5d3f89104e35)
 
 The Bound Contract pictured above creates a pair with each half called "Wing's Bound Contract" that allows two players to use their Contract Portals to endlessly exchange Oak Logs or Spruce Logs for Iron Ingots at a rate of 8 logs per ingot. To finish creating the Bound Contract pair, press the golden quill button on the bottom right.
+
+> [!WARNING]
+> In order to balance out their usefulness in interdimensional item transport, 5% of all items exchanged via a Bound Contract are destroyed.
+>
+> This can be changed in your server's configs.
 
 Note: at some times you may see an exclamation appoint above a Contract Portal containing a Bound Contract, rather than the usual floating item. A yellow exclamation mark means the linked Bound Contract is either not placed in a portal, or is placed in a portal inside an unloaded chunk. A red exclamation mark means that the same player placed both sides of the Bound Contract, which is not allowed on some servers. Either way, you can still drop items into the Contract Portal; they will resume exchanging inputs as soon as the problem is resolved.
