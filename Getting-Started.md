@@ -32,7 +32,10 @@ Abyssal Contracts are the central feature of Wing's Contracts. They allow you to
 - (optionally) a level and max level
 - (optionally) an expiration time, in cycles
 
-On most servers, all Abyssal Contracts will have the same cycle length (by default 24 hours). The contract's first cycle begins the moment you acquire it.
+> [!NOTE]
+> On most servers, all Abyssal Contracts will have the same cycle length (by default 24 hours).
+> 
+> The contract's first cycle begins the moment you acquire it.
 
 During each cycle, you can exchange items using the Abyssal Contract up to the contract's unit limit for that cycle. At the start of each cycle the contract renews, allowing you to fill it up to its unit limit once again.
 
