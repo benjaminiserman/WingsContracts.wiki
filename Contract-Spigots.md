@@ -11,3 +11,6 @@ Use Contract Spigots to show off the wastefulness of your server's industry!
 ![image](https://github.com/user-attachments/assets/ccef307a-5563-4693-a1d4-d1f4df92c6a0)
 
 By default they can be crafted as shown above, but there's a good chance your server made it unobtainable in survival.
+
+> [!NOTE]
+> On our private server we set all Abyssal Contract's to be from "Tim", a lava block beneath a Contract Spigot at the center of our world.
