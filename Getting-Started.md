@@ -38,6 +38,6 @@ Bound Contracts allow you to link two portals with a custom contract between two
 
 ![image](https://github.com/user-attachments/assets/e0df979c-438f-452e-8c18-5d3f89104e35)
 
-The Bound Contract pictured above creates a pair with each half called "Wing's Bound Contract" that allows two players to use their Contract Portals to endlessly exchange Oak Logs or Spruce Logs for Iron Ingots at a rate of 8 logs per ingot.
+The Bound Contract pictured above creates a pair with each half called "Wing's Bound Contract" that allows two players to use their Contract Portals to endlessly exchange Oak Logs or Spruce Logs for Iron Ingots at a rate of 8 logs per ingot. To finish creating the Bound Contract pair, press the golden quill button on the bottom right.
 
 Note: at some times you may see an exclamation appoint above a Contract Portal containing a Bound Contract, rather than the usual floating item. A yellow exclamation mark means the linked Bound Contract is either not placed in a portal, or is placed in a portal inside an unloaded chunk. A red exclamation mark means that the same player placed both sides of the Bound Contract, which is not allowed on some servers. Either way you can still drop items into the Contract Portal—they will exchange inputs as soon as the other side is ready.
