@@ -1,6 +1,7 @@
 #### For Players
 * [[Landing]]
 * [[Getting Started]]
+* [[Contract Spigots]]
 
 #### For Developers & Server Owners
 * [[How to Configure Wing's Contracts]]
