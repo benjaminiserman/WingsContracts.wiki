@@ -97,3 +97,8 @@ It generally shouldn't matter except when using a `tag` key, but all values are 
 | !<-    | Does not Contain         | see above                                                                                     |
 | $      | Matches Regex            | Checks if the Regex represented by the value matches the key property interpreted as a string |
 | !$     | Does not Match Regex     | see above                                                                                     |
+
+> [!NOTE]
+> Regex is a very powerful tool used by many text editors and search tools, as well as by this mod.
+> 
+> It's a very useful thing to know! You can learn it for free on [RegexLearn](https://regexlearn.com/) or [RegexOne](https://regexone.com/).
