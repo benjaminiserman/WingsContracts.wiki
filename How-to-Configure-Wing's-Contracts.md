@@ -99,6 +99,6 @@ It generally shouldn't matter except when using a `tag` key, but all values are 
 | !$     | Does not Match Regex     | see above                                                                                     |
 
 > [!NOTE]
-> Regex is a very powerful tool used by many text editors and search tools, as well as by this mod.
+> Regex is a powerful string-matching tool used by many text editors and search tools, as well as by this mod.
 > 
 > It's a very useful thing to know! You can learn it for free on [RegexLearn](https://regexlearn.com/) or [RegexOne](https://regexone.com/).
