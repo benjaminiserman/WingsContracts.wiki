@@ -21,10 +21,27 @@ Some notes on the Contract Portal:
 - Contract Portals support hopper input from the top, and you can take out the rewards with a hopper on the bottom.
 - Contract Portals support Create mod's Engineer's Goggles, Factory Gauges, and Display Links.
 
-# Obtaining Abyssal Contracts
+# Abyssal Contracts
 
 ![contracts](https://github.com/user-attachments/assets/6138e7f2-5e81-4c7c-b3f1-5444c488e37c)
 
+Abyssal Contracts are the central feature of Wing's Contracts. They allow you to exchange certain items with the server for rewards. Each Abyssal Contract has:
+- a set of accepted items, tags, and/or conditions
+- a per-unit reward and exchange rate
+- a cycle duration
+- (optionally) a level and max level
+- (optionally) an expiration time, in cycles
+
+On most servers, all Abyssal Contracts will have the same cycle length (by default 24 hours). The contract's first cycle begins the moment you acquire it.
+
+During each cycle, you can exchange items using the Abyssal Contract up to the contract's unit limit for that cycle. At the start of each cycle the contract renews, allowing you to fill it up to its unit limit once again.
+
+As an Abyssal Contract levels up, it becomes bigger and bigger, accepting more units. By default most Abyssal Contracts double in size with each level up, allowing you to acquire many more rewards with higher-level contracts. Abyssal Contracts will automatically level up under the following conditions:
+- your server has leveling enabled for that contract
+- the contract is below its max level (by default most contracts have a max level of 10)
+- every unit of the contract was fulfilled last cycle
+
+## Obtaining Abyssal Contracts
 Depending on the server you're playing on, some or all of the following methods of obtaining Abyssal Contracts may be available:
 - Right-click an empty Contract Portal and pick a contract from the pool.
 - Craft a Blank Abyssal Contract (recipe shown in next section) and right-click with it in your hand.
@@ -34,7 +51,7 @@ Depending on the server you're playing on, some or all of the following methods 
 
 ![image](https://github.com/user-attachments/assets/a2880ccf-c2b3-49f6-b9b7-69fa4aa0981c)
 
-Bound Contracts allow you to link two portals with a custom contract between two players. Linked Contract Portals can exchange items across any distance and across dimensions, as long as the chunks on both sides are loaded. To balance this, 5% of items exchanged through a Bound Contract are lost by default.
+Bound Contracts allow you to link two portals with a custom contract between two players. Linked Contract Portals can exchange items across any distance and across dimensions, as long as the chunks on both sides are loaded. To balance this, 5% of items exchanged through a Bound Contract are lost by default. Bound Contracts allow endless two-way exchange, as long as both sides keep pumping in items. Thus, Bound Contracts do not use cycles and cannot level up.
 
 ![image](https://github.com/user-attachments/assets/e0df979c-438f-452e-8c18-5d3f89104e35)
 
