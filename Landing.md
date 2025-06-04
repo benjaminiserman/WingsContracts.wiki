@@ -1,14 +1,14 @@
 # About
 Warning: Wing's Contracts requires [Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-api) and [Kotlin for Forge](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge) or [Fabric Language Kotlin](https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin)
 
-**Wing's Contracts** is a mod that provides rewards for players to incentivize them to automate bulk-item production. Wing's Contracts is designed to work in Vanilla without any other content mods, but it's also designed to integrate well with tech and automation mods like [Create](https://www.curseforge.com/minecraft/mc-mods/create). Wing's Contracts is highly configurable so that server owners and modpack creators can tweak it to match their overall design.
+**Wing's Contracts** is a mod that provides rewards for players to incentivize them to automate bulk-item production. It's designed to work in Vanilla without any other content mods, but it's also designed to integrate well with tech and automation mods like [Create](https://www.curseforge.com/minecraft/mc-mods/create). Wing's Contracts is highly configurable so that server owners and modpack creators can tweak it to match their overall design.
 
 **Features**
 - Contracts can be used to easily exchange items between players ([Bound Contracts](https://github.com/benjaminiserman/WingsContracts/wiki/Getting-Started#b2b-sales-in-minecraft)) or with the server itself ([Abyssal Contracts](https://github.com/benjaminiserman/WingsContracts/wiki/Getting-Started#abyssal-contracts))
 - Rich default integrations with [Create](https://www.curseforge.com/minecraft/mc-mods/create) (Forge only: including support for factory gauges, display links, engineer's goggles, and ponders), [Computercraft](https://www.curseforge.com/minecraft/mc-mods/computercraft), [Create: Numismatics](https://www.curseforge.com/minecraft/mc-mods/numismatics), and [Vegan Delight](https://www.curseforge.com/minecraft/mc-mods/vegan-delight), plus built-in contract compatibility for 20+ other mods.
 - Currency denomination support so Wing's Contracts can serve as the backbone of your server's economy.
 - Optional scoreboard support so players can compete in their automation skills.
-- Rich [datapack and config support](https://github.com/benjaminiserman/WingsContracts/wiki/How-to-Configure-Wing%27s-Contracts) so you can tweak the mod to fit your server or modpack's design.
+- Flexible [datapack and config support](https://github.com/benjaminiserman/WingsContracts/wiki/How-to-Configure-Wing%27s-Contracts) so you can tweak the mod to fit your server or modpack's design.
 - A [cosmetic spigot block](https://github.com/benjaminiserman/WingsContracts/wiki/Contract-Spigots) so you can show what happens to contracted items after the contract is fulfilled. (lava blocks, anyone?)
 - An [example datapack](https://github.com/benjaminiserman/WingsContracts/tree/main/example_datapack) is provided to assist you in learning how to configure the mod as you wish.
 
