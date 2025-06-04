@@ -2,37 +2,48 @@ Wing's Contracts is configured using a server config and a series of datapacks. 
 
 # The Server Config
 
-Server configs work a little differently from the usual client or common configs you might be used to. Server configs are attached to a particular world. For example on a Forge installation on Windows with no mod loader, you can find the server config file in `%appdata%/.minecraft/saves/world_name_here/serverconfig/wingscontracts-server.toml`, instead of the usual `%appdata%/.minecraft/config`. Additionally, any server config in your `%appdata%/.minecraft/defaultconfigs/` will be copied into new worlds you create.
+Server configs work a little differently from the usual client or common configs you might be used to. Server configs are attached to a particular world. For example, on a Forge installation on Windows with no mod loader, you can find the server config file in `%appdata%/.minecraft/saves/world_name_here/serverconfig/wingscontracts-server.toml`, instead of the usual `%appdata%/.minecraft/config`. Additionally, any server config in your `%appdata%/.minecraft/defaultconfigs/` will be copied into new worlds you create.
 
 The server config has detailed descriptions for each setting, but I'll highlight a few key settings here:
-- `abyssalContractGrowthFunction`, `defaultQuantityGrowthFactor`, and `defaultMaxLevel` — These three values are used together to determine how Abyssal Contracts change as they level up. When a contract levels up, only the number of units demanded changes. You can use these settings to change the rate Abyssal Contracts grow at as they level up, whether they grow exponentially (default) or linearly, and whether they can level up at all.
-- `defaultRewardMultiplier` and `defaultCountPerUnitMultiplier` — These two values can be tweaked to change the unit prices of Abyssal Contracts
+- `abyssalContractGrowthFunction`, `defaultQuantityGrowthFactor`, and `defaultMaxLevel` — These three values are used together to determine how Abyssal Contracts change as they level up.
+  - When a contract levels up, only the number of units demanded changes. 
+  - You can use these settings to change the rate Abyssal Contracts grow at as they level up, whether they grow exponentially (default) or linearly, and whether they can level up at all.
+- `defaultRewardMultiplier` and `defaultCountPerUnitMultiplier` — These two values can be tweaked to change the unit prices of Abyssal Contracts.
 - `defaultUnitsDemandedMultiplier` — This value determines the overall size of an Abyssal Contract—the total number of units that can be fulfilled into this contract during one cycle.
-- `replaceRewardWithRandomRate` and `replaceRewardWithRandomFactor` — `replaceRewardWithRandomRate` is the percentage of Abyssal Contracts will have their usual reward replaced with the *input of another contract*. `replaceRewardWithRandomFactor` is used to set how equal this exchange should be. You can set it as high as `1.0` to make it an equivalent exchange, but I don't recommend going higher than that. This feature is primarily intended for singleplayer to give players new ways to automate items. On multiplayer you may want to set this to `0` so that contracts only give rewards from the default reward bag. Either way, Abyssal Contracts with a specific configured reward item will never have their reward replaced.
-- `boundContractLossRate` and `boundContractRequiresTwoPlayers` — These two values can be used to balance Bound Contracts. By default the loss rate is set to `0.05` so that 5% of items entered into Bound Contracts are lost. This is done to disincentivize players making Bound Contracts with themselves to transport items over long distances, but you may wish to disable this nerf by setting it to `0`.
-- `abyssalContractsPoolOptions` and `allowBlankAbyssalContractUse` — Abyssal Contracts can be acquired from the Abyssal Contracts Pool from right-clicking a Contract Portal, or by crafting a Blank Abyssal Contract and right-clicking with it. If you want to use a custom way of obtaining Abyssal Contracts (e.g.: [[Commands]]) or you want to disable Abyssal Contracts entirely, disable both of these. On servers I recommend disabling `allowBlankAbyssalContractUse` to slow things down a bit.
-- `denominations` — If you'd like to use a custom currency, add its various currency items and their values here. Then add at least one of those items to the `defaultRewards` in a datapack. See below for more details on how to do this. Apologies for the poor formatting here: issue [#8](https://github.com/benjaminiserman/WingsContracts/issues/8) is open to fix this.
+- `replaceRewardWithRandomRate` and `replaceRewardWithRandomFactor` — `replaceRewardWithRandomRate` is the percentage of Abyssal Contracts that will have their usual reward replaced with the *input of another contract*.
+  - `replaceRewardWithRandomFactor` is used to set how equal this exchange should be. You can set it as high as `1.0` to make it an equivalent exchange, but I don't recommend going higher than that.
+  - This feature is primarily intended for singleplayer to give players new ways to automate items. On multiplayer you may want to set this to `0` so that contracts only give rewards from the default reward bag.
+  - Either way, Abyssal Contracts with a specific configured reward item will never have their reward replaced.
+- `boundContractLossRate` and `boundContractRequiresTwoPlayers` — These two values can be used to balance Bound Contracts. By default, the loss rate is set to `0.1` so that 10% of items entered into Bound Contracts are lost.
+  - This is done to disincentivize players from making Bound Contracts with themselves in order to transport items over long distances.
+  - You may wish to disable this nerf by setting `boundContractLossRate` to `0`.
+- `abyssalContractsPoolOptions` and `allowBlankAbyssalContractUse` — Abyssal Contracts can be acquired from the Abyssal Contracts Pool by right-clicking a Contract Portal, or by crafting a Blank Abyssal Contract and right-clicking with it in hand.
+  - If you want to use a custom way of obtaining Abyssal Contracts (e.g.: [[Commands]]) or you want to disable Abyssal Contracts entirely, disable both of these.
+  - On servers, I recommend disabling `allowBlankAbyssalContractUse` to slow things down a bit.
+- `denominations` — If you'd like to use a custom currency, add its various currency items and their values here. Then, add at least one of those items to the `defaultRewards` in a datapack. 
+  - See below for more details on how to do this.
+  - Apologies for the poor formatting here: issue [#8](https://github.com/benjaminiserman/WingsContracts/issues/8) is open to fix this.
 
 Note: if you make any major changes to `defaultRewardMultiplier`, `defaultUnitsDemandedMultiplier`, `contractGrowthFunction`, `defaultGrowthFactor`, or `defaultMaxLevel`, be sure to change `rarityThresholds` to match. 
 
 # Datapacks
 
 Wing's Contracts uses datapacks to:
-1. Define the possible contracts that can appear in the Abyssal Contracts pool, or when a player right-clicks with a Blank Abyssal Contract. (`contracts`)
-2. Create the weighted bag for Abyssal Contract random rewards. (`rewards`)
-3. Block certain items from every appearing as an Abyssal Contract reward via the `replaceRewardWithRandomRate` config setting. (`blockedReplacementRewards`)
+1. Define the possible contracts that can appear in the Abyssal Contracts pool or be acquired when a player right-clicks with a Blank Abyssal Contract (`contracts`).
+2. Create the weighted bag for Abyssal Contract random rewards (`rewards`).
+3. Block certain items from ever appearing as an Abyssal Contract reward via the `replaceRewardWithRandomRate` config setting (`blockedReplacementRewards`).
 
 ## Setting Up Your Datapack
 
-Every world save has a `datapacks` folder, just like it has a `serverconfig` folder as described above. To add a datapack to an existing world, drop it in that folder. Then, load into your world and run `/datapack list available`. Once you find your datapack there, run `/datapack enable "your_datapack_name_here"`. Finally, run `/reload`. You can use the `/contract debug list 1` command to see what contracts have been loaded. For more information, check out the [Datapacks article from the Minecraft Wiki](https://minecraft.wiki/w/Data_pack).
+Every world save has a `datapacks` folder, just like it has the `serverconfig` folder described above. To add a datapack to an existing world, drop it in that folder. Then, load into your world and run `/datapack list available`. Once you find your datapack there, run `/datapack enable "your_datapack_name_here"`. Finally, run `/reload`. You can use the `/contract debug list` command to see what contracts have been loaded. For more information, check out the [Datapacks article from the Minecraft Wiki](https://minecraft.wiki/w/Data_pack).
 
-A datapack has been included in this repo to serve as an example on how to configure the mod's various systems. You can download this folder and place it directly into your .minecraft directory or world's `datapacks` folder to serve as an example for building your own datapack. This example datapack can be found [here](https://github.com/benjaminiserman/WingsContracts/tree/main/example_datapack). Check out the example datapack's `pack.mcmeta` file to learn more.
+A datapack has been included in this repo to serve as an example of how to configure the mod's various systems. You can download this folder and place it directly into your `.minecraft` directory or into your world's `datapacks` folder to serve as an example for building your own datapack. This example datapack can be found [here](https://github.com/benjaminiserman/WingsContracts/tree/main/example_datapack). Check out the example datapack's `pack.mcmeta` file to learn more.
 
 Additionally, you can find the entirety of the mod's default datapack [here](https://github.com/benjaminiserman/WingsContracts/tree/main/common/src/main/resources/data/wingscontracts/wingscontracts). 
 
 ## Configuring Datapacks
 
-The best way to learn how to configure the mod's datapacks is to try out making a datapack yourself. The examples listed above should be enough information to get most everything figured out, but here's a few more details and tips:
+The best way to learn how to configure the mod's datapacks is to try making a datapack yourself. The examples listed above should be enough information to get most everything figured out, but here are a few more details and tips:
 - The `item` property of entries within the `rewards` property is serialized directly from JSON into NBT. Thus, you can include NBT tags in it, as shown in the example datapack.
 - The `name`, `description`, `shortTargetList`, and `author` properties for contract entries all accept either a lang key or a regular string. I recommend using a lang key and lang file as shown in the examples, but you can enter text directly into the property if all users of your server speak the same language.
 - The `shortTargetList` property of contract entries is the simplified target name used when the contract is hovered but the shift key is not pressed.
@@ -49,8 +60,8 @@ Contracts can optionally provide a semicolon-delimited list of `targetConditions
 |--------------------|--------------------------------------------------------------------------------------------|
 | attribute          | used for matching item attributes—see more below                                           |
 | mod                | the ID of the mod the item is from (or "minecraft" for vanilla items)                      |
-| path               | the full ID of the item, including the namespace (e.g. "minecraft:diamond")                |
-| id                 | the ID of the item (e.g. "diamond")                                                        |
+| path               | the ID of the item (e.g. "diamond")                                                        |
+| id                 | the full ID of the item, including the namespace (e.g. "minecraft:diamond")                |
 | isBarVisible       | whether or not a bar is visible at the bottom of the item, for example the durability bar  |
 | barWidth           | the width of the bar mentioned above                                                       |
 | barColor           | the color of the bar mentioned above, as a hexadecimal number                              |
@@ -89,13 +100,13 @@ It generally shouldn't matter except when using a `tag` key, but all values are 
 |--------|--------------------------|-----------------------------------------------------------------------------------------------|
 | ==     | Equals                   |                                                                                               |
 | !=     | Not Equals               |                                                                                               |
-| <      | Less Than                | Compares numerically for numbers and lexicographically otherwise                              |
+| <      | Less Than                | compares numerically for numbers and lexicographically otherwise                              |
 | >      | Greater Than             | see above                                                                                     |
 | <=     | Less Than or Equal To    | see above                                                                                     |
 | >=     | Greater Than or Equal To | see above                                                                                     |
-| <-     | Contains                 | Checks if the key property contains the value as a string                                     |
+| <-     | Contains                 | checks if the key property contains the value as a string                                     |
 | !<-    | Does not Contain         | see above                                                                                     |
-| $      | Matches Regex            | Checks if the Regex represented by the value matches the key property interpreted as a string |
+| $      | Matches Regex            | checks if the Regex represented by the value matches the key property interpreted as a string |
 | !$     | Does not Match Regex     | see above                                                                                     |
 
 > [!NOTE]
