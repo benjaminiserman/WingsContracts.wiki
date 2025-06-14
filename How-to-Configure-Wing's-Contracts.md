@@ -79,7 +79,8 @@ Contracts can optionally provide a semicolon-delimited list of `targetConditions
 | saturationModifier | how much saturation the item refills (e.g.: 2.4 for an apple)                              |
 | isMeat             | whether or not an item can be fed to dogs                                                  |
 | canAlwaysEat       | whether or not an item can be eaten at full hunger (e.g.: golden apples)                   |
-| isFastFood         | whether or not an item can be eaten quickly (e.g.: dried kelp)                             |
+| isFastFood         | (only before 1.21) whether or not an item can be eaten quickly (e.g.: dried kelp)          |
+| eatSeconds         | (only 1.21 and above) the number of seconds it takes to eat an item (default: 1.61)        |
 | isBlock            | whether or not an item is a placeable (e.g.: cobblestone, dandelion, seeds)                |
 | class              | the Java class name of the item (e.g.: net.minecraft.world.item.BlockItem for cobblestone) |
 | displayName        | the name of the item in the server's language (affected by anvil renames)                  |
